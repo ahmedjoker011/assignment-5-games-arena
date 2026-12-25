@@ -1,0 +1,30 @@
+/* ===== Fonts (local) ===== */
+@font-face {
+    font-family: "Chakra Petch";
+    src: url(../fonts/ChakraPetch-Light.ttf);
+    font-weight: 300;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    src: url(../fonts/ChakraPetch-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    src: url(../fonts/ChakraPetch-Medium.ttf);
+    font-weight: 500;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    src: url(../fonts/ChakraPetch-SemiBold.ttf);
+    font-weight: 600;
+}
+@font-face {
+    font-family: "Chakra Petch";
+    src: url(../fonts/ChakraPetch-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Days One";
+    src: url(../fonts/DaysOne-Regular.ttf);
+}
